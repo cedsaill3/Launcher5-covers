@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "mods": [
+  {
+   "nom": "VI-Patch",
+   "jeu": "Grand Theft Auto VI",
+   "id": "PPSA38500",
+   "versions": "01.002.001 / 01.002.002",
+   "depot": "ZiZc3/VI-Patch",
+   "elf": "vi-patch.elf",
+   "reglages": "/data/vi-patch/vipatch.txt",
+   "description": {
+    "fr": "60 FPS, 1080p, météo, vue à la première personne, effets de l'image…",
+    "en": "60 FPS, 1080p, weather, first-person view, image effects…",
+    "es": "60 FPS, 1080p, clima, primera persona, efectos de imagen…",
+    "de": "60 FPS, 1080p, Wetter, Ego-Perspektive, Bildeffekte…",
+    "it": "60 FPS, 1080p, meteo, prima persona, effetti dell'immagine…",
+    "pt": "60 FPS, 1080p, meteorologia, primeira pessoa, efeitos de imagem…"
+   }
+  }
+ ]
+}
